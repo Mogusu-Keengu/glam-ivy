@@ -28,7 +28,7 @@ export const hero = {
   cta: 'Book Your Glam',
   byLine: 'By appointment · Nairobi, Kenya',
   // Put your photo in /public/images and update the path
-  image: '/src/assets/Hero.png',
+  image: 'images/Hero.png',
   // NEW: width / height of your hero photo, e.g. '4 / 5' portrait, '1 / 1' square
   imageAspect: '4 / 5',
   caption: 'Vol. 01 / The Roselle Edit',
@@ -174,10 +174,10 @@ export const portfolio = {
   title: 'The Roselle Edit',
   subtitle: 'Bridal portraits, soft glam and looks made for the camera.',
   items: [
-    { id: 1, title: 'The Modern Bride', image: '/src/assets/Portfolio1.png', fallback: 'from-[#e9d3c3] via-[#c9a58f] to-[#8a5a4a]' },
-    { id: 2, title: 'Soft Focus', image: '/src/assets/Portfolio2.png', fallback: 'from-[#e8a07a] via-[#c2714f] to-[#7a3b2a]' },
-    { id: 3, title: 'Velvet After Dark', image: '/src/assets/Portfolio3.png', fallback: 'from-[#8c1b3b] via-[#5a1027] to-[#2a0a1b]' },
-    { id: 4, title: 'Gilded Skin', image: '/src/assets/Portfolio4.png', fallback: 'from-[#e0b36a] via-[#a8642f] to-[#4a2210]' },
+    { id: 1, title: 'The Modern Bride', image: 'images/Portfolio1.png', fallback: 'from-[#e9d3c3] via-[#c9a58f] to-[#8a5a4a]' },
+    { id: 2, title: 'Soft Focus', image: 'images/Portfolio2.png', fallback: 'from-[#e8a07a] via-[#c2714f] to-[#7a3b2a]' },
+    { id: 3, title: 'Velvet After Dark', image: 'images/Portfolio3.png', fallback: 'from-[#8c1b3b] via-[#5a1027] to-[#2a0a1b]' },
+    { id: 4, title: 'Gilded Skin', image: 'images/Portfolio4.png', fallback: 'from-[#e0b36a] via-[#a8642f] to-[#4a2210]' },
   ],
 }
 
