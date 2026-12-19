@@ -11,7 +11,7 @@ export const brand = {
   tagline: 'Makeup Atelier',
   city: 'Nairobi, KE',
   // Country code + number, digits only (no + or spaces)
-  whatsapp: '254724083803',
+  whatsapp: '254790026189',
 }
 
 export const nav = [
